@@ -10,7 +10,7 @@ Reference Intervals are established using the central 95% range of measurements,
 
 All tables can be saved as CSV and figures as PNG or some as EPS and JPEG. For plotly figures use the menu in the right corner. 
 
-<img src="https://github.com/SandraKla/AdRI_GAMLSS/blob/master/www/shiny_overview.png"/>
+<img src="https://github.com/SandraKla/AdRI_GAMLSS/blob/main/www/shiny_overview.png"/>
 
 ## Installation 
 
