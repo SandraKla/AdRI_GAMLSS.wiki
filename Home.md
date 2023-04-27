@@ -1,14 +1,12 @@
 Welcome to the AdRI_GAMLSS wiki!
 
-This Shiny App was developed to create **A**ge-**d**ependent **R**eference **I**ntervals (**AdRI**) using [**GAMLSS**]. 
+This Shiny App was developed to create **A**ge-**d**ependent **R**eference **I**ntervals (**AdRI_GAMLSS**) using **Generalized additive models for location, scale and shape (GAMLSS)**. 
 
 *** **Warning!** This Shiny App has not been enough validated for the basis of a medical diagnosis! There is no warranty for the app and/or the reference intervals! ***
 
 The distribution of the data for the **LMS**-Method is selected from the Box-Cox Cole & Green Distribution (`BCCG`), Box-Cox Power Exponential Distribution (`BCPE`) or Box-Cox t-Distribution (`BCT`) and for **GAMLSS** additionally the Normal-Distribution (`NO`) and Log-Normal-Distribution (`LOGNO`). The models are created with the package [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html). The **GAMLSS** Models have different additive terms for smoothing.
 
-Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles. The CLSI guideline recommends a minimum sample size of 120. 
-
-All tables can be saved as CSV and figures as PNG or some as EPS and JPEG. For plotly figures use the menu in the right corner. 
+Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles. All tables can be saved as CSV. For plotly figures use the menu in the right corner. 
 
 <img src="https://github.com/SandraKla/AdRI_GAMLSS/blob/main/www/shiny_overview.png"/>
 
