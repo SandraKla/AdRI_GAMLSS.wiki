@@ -124,6 +124,15 @@ The models can be compared to the following metrics:
 RI = Reference Intervals
 CI = Confidence Intervals
 
+## Contact
+
+You are welcome to:
+- Submit suggestions and Bugs at: https://github.com/SandraKla/AdRI_GAMLSS/issues
+- Make a pull request on: https://github.com/SandraKla/AdRI_GAMLSS/pulls
+- Write an Email with any questions and problems to: s.klawitter@ostfalia.de
+
+Link to the publication: [A visualization tool for continuous reference intervals based on GAMLSS](https://www.degruyter.com/document/doi/10.1515/labmed-2023-0033/html)
+
 ## References
 
 David A Colantonio, Lianna Kyriakopoulou, Man Khun Chan, Caitlin H Daly, Davor Brinc, Allison A Venner, Maria D Pasic, David Armbruster, Khosrow Adeli, Closing the Gaps in Pediatric Laboratory Reference Intervals: A CALIPER Database of 40 Biochemical Markers in a Healthy and Multiethnic Population of Children, Clinical Chemistry, Volume 58, Issue 5, 1 May 2012, Pages 854–868, [https://doi.org/10.1373/clinchem.2011.177741](https://doi.org/10.1373/clinchem.2011.177741)
