@@ -117,6 +117,7 @@ The models can be compared to the following metrics:
 * [rpart](https://cran.r-project.org/web/packages/rpart/index.html): ≥ 4.1-15 
 * [rpart.plot](https://cran.r-project.org/web/packages/rpart.plot/index.html): ≥ 3.1.0
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html): ≥ 1.7.1
+* [shinydashboard](https://cran.r-project.org/web/packages/shinydashboard/index.html) ≥ 0.7.2
 * [zoo](https://cran.r-project.org/web/packages/zoo/index.html): ≥ 1.8-9
 
 ## Abbreviations
