@@ -4,7 +4,7 @@ This Shiny App was developed to create **A**ge-**d**ependent **R**eference **I**
 
 *** **Warning!** This Shiny App has not been enough validated for the basis of a medical diagnosis! There is no warranty for the app and/or the reference intervals! ***
 
-The distribution of the data for the **LMS**-Method is selected from the Box-Cox Cole & Green Distribution (`BCCG`), Box-Cox Power Exponential Distribution (`BCPE`) or Box-Cox t-Distribution (`BCT`) and for **GAMLSS** additionally the Normal-Distribution (`NO`) and Log-Normal-Distribution (`LOGNO`). The models are created with the package [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html). The **GAMLSS** Models have different additive terms for smoothing.
+The distribution of the data for the **LMS**-Method is selected from the Box-Cox Cole & Green Distribution (`BCCG`), Box-Cox Power Exponential Distribution (`BCPE`) or Box-Cox t-Distribution (`BCT`) and for **GAMLSS** additionally the Normal-Distribution (`NO`) and Log-Normal-Distribution (`LOGNO`). The models are created with the package [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html). The **GAMLSS** have different additive terms for smoothing.
 
 Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles. All tables can be saved as CSV. For plotly figures use the menu in the right corner. 
 
@@ -25,7 +25,7 @@ runGitHub("AdRI_GAMLSS", "SandraKla")
 
 **Method 2:**
 Download the Zip-File from this Shiny App. Unzip the file and set your working direction to the path of the folder. 
-The package [shiny](https://cran.r-project.org/web/packages/shiny/index.html) must be installed before using the Shiny App:
+The package [shiny](https://cran.r-project.org/web/packages/shiny/index.html) and [shinydashboard](https://cran.r-project.org/web/packages/shinydashboard/index.html) must be installed before using the Shiny App:
 
 ```bash
 # Test if shiny is installed:
@@ -107,7 +107,7 @@ The models can be compared to the following metrics:
 
 ## Versions
 
-* [R](https://www.r-project.org) version 4.1.3 (One Push-Up)
+* [R](https://www.r-project.org) version 4.2.0 (Vigorous Calisthenics)
 * [boot](https://cran.r-project.org/web/packages/boot/index.html): ≥ 1.3-28
 * [dplyr](https://cran.r-project.org/web/packages/dplyr/index.html): ≥ 1.0.8
 * [DT](https://cran.r-project.org/web/packages/DT/index.html): ≥ 0.21
